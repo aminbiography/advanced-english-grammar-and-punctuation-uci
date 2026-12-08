@@ -162,6 +162,13 @@ This repository is provided as a supporting graphical reference aligned with an 
 
 ---
 
-© Mohammad Aminul Islam. All rights reserved.
+## Author
+
+**Mohammad Aminul Islam**
+
+- GitHub: [aminbiography](https://github.com/aminbiography/)
+- Project Repository: [Advanced Grammar & Punctuation Project](https://github.com/aminbiography/advanced-english-grammar-and-punctuation-uci)
 
 ---
+
+#AdvancedGrammarAndPunctuation #AcademicEnglish #EnglishGrammar #GrammarAndPunctuation #UniversityOfCaliforniaIrvine #UCI #Coursera #InternationalPrograms #EnglishLanguageLearning #EnglishLanguageEducation #VerbTenses #ClauseStructures #PunctuationRules #Conjunctions #DiscourseMarkers #WritingSkills #GrammarLearning #GraphicOrganizer #InteractiveLearning #HTML5 #CSS3 #JavaScript #FrontendDevelopment #WebDevelopment #AcademicProject #EducationalTechnology #PersonalNotes #MohammadAminulIslam
