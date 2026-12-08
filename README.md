@@ -5,7 +5,7 @@
 
 ---
 
-# **Advanced Grammar & Punctuation Project | University of California, Irvine (UCI)**
+## **Advanced Grammar & Punctuation Project | University of California, Irvine (UCI)**
 
 A structured *HTML/CSS/JavaScript application* developed as a supporting repository for an official *Graphic Organizer Chart and Graphic Organizer Web*, based on coursework from the *University of California, Irvine (International Programs)*, delivered through *Coursera*.
 
