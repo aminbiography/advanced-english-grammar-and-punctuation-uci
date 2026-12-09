@@ -3,7 +3,7 @@
   <img src="https://img.shields.io/static/v1?label=Project&amp;message=Academic%20English&amp;color=purple&amp;style=for-the-badge&amp;labelColor=green" alt="Project - Academic English">
 </p> 
 
----  
+---    
 
 ## **Advanced Grammar & Punctuation Project | University of California, Irvine (UCI)**
 
