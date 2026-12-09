@@ -11,6 +11,7 @@ A structured *HTML/CSS/JavaScript application* developed as a supporting reposit
 
 ---
 
+## **Explore the Application:**
 **Live Project Website:** [Advanced English Grammar and Punctuation – University of California, Irvine](https://aminbiography.github.io/advanced-english-grammar-and-punctuation-uci/)
 
 ---
